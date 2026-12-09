@@ -10,6 +10,10 @@ router.get('/:seed', function(req, res, next) {
   res.render('index', {
     title: 'Startup generator',
     seed: req.params.seed
+  },
+  {
+    title: 'New route',
+    seed: 123
   });
 });
 
